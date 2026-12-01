@@ -1,0 +1,275 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>OfficeSpace | Planta Interativa</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <header>
+        <a href="#inicio" class="logo">
+            <span>O</span>
+            OfficeSpace
+        </a>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#planta">Planta Baixa</a>
+            <a href="#informacoes">Ambientes</a>
+        </nav>
+    </header>
+
+    <!-- APRESENTAÇÃO -->
+    <section class="hero" id="inicio">
+        <div class="hero-texto">
+            <span class="subtitulo">NOSSA ESTRUTURA</span>
+
+            <h1>Conheça nosso<br>
+                <span>espaço empresarial.</span>
+            </h1>
+
+            <p>
+                Explore nossa planta baixa interativa e descubra
+                cada ambiente do nosso escritório.
+            </p>
+
+            <a href="#planta" class="botao">
+                Explorar ambientes →
+            </a>
+        </div>
+
+        <div class="hero-icone">🏢</div>
+    </section>
+
+    <!-- PLANTA BAIXA -->
+    <main>
+
+        <section class="secao" id="planta">
+
+            <div class="titulo">
+                <span class="subtitulo">MAPA INTERATIVO</span>
+                <h2>Planta Baixa</h2>
+                <p>
+                    Clique diretamente em um cômodo da imagem
+                    para conhecer o ambiente.
+                </p>
+            </div>
+
+            <div class="planta">
+
+                <img src="planta.png"
+                     alt="Planta baixa do escritório">
+
+                <!-- ÁREA DE TRABALHO -->
+                <a href="#escritorio"
+                   class="comodo escritorio"
+                   aria-label="Área de trabalho">
+                    <span>Área de trabalho</span>
+                </a>
+
+                <!-- SALA DE REUNIÕES -->
+                <a href="#reuniao"
+                   class="comodo reuniao"
+                   aria-label="Sala de reuniões">
+                    <span>Sala de reuniões</span>
+                </a>
+
+                <!-- COPA -->
+                <a href="#copa"
+                   class="comodo copa"
+                   aria-label="Copa">
+                    <span>Copa</span>
+                </a>
+
+                <!-- RECEPÇÃO -->
+                <a href="#recepcao"
+                   class="comodo recepcao"
+                   aria-label="Recepção">
+                    <span>Recepção</span>
+                </a>
+
+                <!-- BANHEIRO -->
+                <a href="#banheiro"
+                   class="comodo banheiro"
+                   aria-label="Banheiro">
+                    <span>Banheiro</span>
+                </a>
+
+            </div>
+
+            <div class="dica">
+                <span>💡</span>
+                Selecione qualquer ambiente para visualizar seus detalhes.
+            </div>
+
+        </section>
+
+        <!-- INFORMAÇÕES DOS AMBIENTES -->
+        <section class="secao informacoes" id="informacoes">
+
+            <div class="titulo">
+                <span class="subtitulo">CONHEÇA OS ESPAÇOS</span>
+                <h2>Informações dos ambientes</h2>
+                <p>Veja os móveis e equipamentos de cada cômodo.</p>
+            </div>
+
+            <!-- ESCRITÓRIO -->
+            <article class="info" id="escritorio">
+
+                <div class="info-icone">💻</div>
+
+                <div class="info-conteudo">
+                    <span class="categoria">ÁREA DE TRABALHO</span>
+                    <h2>Escritório</h2>
+
+                    <p>
+                        Ambiente destinado ao trabalho dos funcionários,
+                        realização de tarefas e atividades administrativas.
+                    </p>
+
+                    <h3>Objetos do ambiente</h3>
+
+                    <ul>
+                        <li>4 mesas de trabalho</li>
+                        <li>Cadeiras de escritório</li>
+                        <li>Computadores</li>
+                        <li>Impressora</li>
+                        <li>Armário</li>
+                    </ul>
+                </div>
+
+            </article>
+
+            <!-- REUNIÕES -->
+            <article class="info" id="reuniao">
+
+                <div class="info-icone">🤝</div>
+
+                <div class="info-conteudo">
+                    <span class="categoria">COLABORAÇÃO</span>
+                    <h2>Sala de reuniões</h2>
+
+                    <p>
+                        Espaço utilizado para reuniões, apresentações,
+                        conversas e planejamento de projetos.
+                    </p>
+
+                    <h3>Objetos do ambiente</h3>
+
+                    <ul>
+                        <li>Mesa de reunião</li>
+                        <li>6 cadeiras</li>
+                        <li>TV</li>
+                        <li>Porta</li>
+                    </ul>
+                </div>
+
+            </article>
+
+            <!-- COPA -->
+            <article class="info" id="copa">
+
+                <div class="info-icone">☕</div>
+
+                <div class="info-conteudo">
+                    <span class="categoria">ALIMENTAÇÃO</span>
+                    <h2>Copa</h2>
+
+                    <p>
+                        Ambiente reservado para refeições e descanso
+                        dos funcionários.
+                    </p>
+
+                    <h3>Objetos do ambiente</h3>
+
+                    <ul>
+                        <li>Geladeira</li>
+                        <li>Micro-ondas</li>
+                        <li>Pia</li>
+                        <li>Mesa</li>
+                        <li>Porta</li>
+                    </ul>
+                </div>
+
+            </article>
+
+            <!-- RECEPÇÃO -->
+            <article class="info" id="recepcao">
+
+                <div class="info-icone">🛋️</div>
+
+                <div class="info-conteudo">
+                    <span class="categoria">ATENDIMENTO</span>
+                    <h2>Recepção</h2>
+
+                    <p>
+                        Local de entrada da empresa, responsável
+                        por receber clientes e visitantes.
+                    </p>
+
+                    <h3>Objetos do ambiente</h3>
+
+                    <ul>
+                        <li>Balcão de atendimento</li>
+                        <li>Sofá</li>
+                        <li>Cadeira</li>
+                        <li>Porta de entrada</li>
+                    </ul>
+                </div>
+
+            </article>
+
+            <!-- BANHEIRO -->
+            <article class="info" id="banheiro">
+
+                <div class="info-icone">🚻</div>
+
+                <div class="info-conteudo">
+                    <span class="categoria">HIGIENE</span>
+                    <h2>Banheiro</h2>
+
+                    <p>
+                        Ambiente destinado à higiene pessoal
+                        dos funcionários e visitantes.
+                    </p>
+
+                    <h3>Objetos do ambiente</h3>
+
+                    <ul>
+                        <li>Vaso sanitário</li>
+                        <li>Pia</li>
+                        <li>Porta</li>
+                    </ul>
+                </div>
+
+            </article>
+
+            <div class="aviso">
+                <p>
+                    📍 Clique em outro ambiente na planta para
+                    consultar suas informações.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <h2>OfficeSpace</h2>
+        <p>Planta baixa interativa da empresa</p>
+        <small>© 2026 - Projeto desenvolvido com HTML e CSS.</small>
+    </footer>
+
+</body>
+</html>
+
